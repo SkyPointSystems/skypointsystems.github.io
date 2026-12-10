@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,14 +30,14 @@
     <section class="hero-content">
       <h2>Cybersecurity Oversight for Small Law Firms</h2>
       <p>
-        Protect your firm’s sensitive client data with structured, high-impact security guidance designed for small teams using Microsoft 365. 
+        Protect your firm’s sensitive client data with structured, high-impact security guidance designed for small teams using Microsoft 365.
         Sky Point Systems helps law firms close critical security gaps, enforce foundational controls, and maintain continuous oversight — all without the cost of a full-time security engineer.
       </p>
 
       <a href="https://outlook.office.com/book/SkyPointSystemsConsultations@skypointsystems.com/?ismsaljsauthenabled" class="cta-button" target="_blank" rel="noopener">Request a Consultation</a>
     </section>
   </main>
-  
+
   <section class="services">
     <h2>Our Services</h2>
     <p class="services-intro">
@@ -44,67 +45,161 @@
     </p>
 
     <div class="services-grid">
-<div class="service-card">
-  <h3>Security Risk Snapshot</h3>
-  <p>
-    An on-site and Microsoft 365 assessment that documents exactly what you have and where you're exposed. You'll receive a written reference packet — asset inventory, network map, and a prioritized list of real risks — plus a walkthrough call to explain it all in plain language.
-  </p>
-  <button class="learn-more-btn" data-target="snapshot-details" onclick="toggleDetails(this)">Learn More</button>
 
-  <div class="service-details" id="snapshot-details">
-    <h4>What's Included</h4>
-    <ul>
-      <li><strong>On-site inventory</strong> of all workstations, laptops, servers, printers, and network equipment — including make, model, serial number, and end-of-life status</li>
-      <li><strong>Microsoft 365 environment audit</strong> — user accounts, admin roles, MFA status, licensing, and Secure Score</li>
-      <li><strong>A written reference packet</strong> you keep — asset inventory, a simple network diagram, and your top 5–8 prioritized risks explained in plain language, not technical jargon</li>
-      <li><strong>A walkthrough call</strong> to go over the findings together and answer questions</li>
-    </ul>
-    <h4>What This Isn't</h4>
-    <p>A sales pitch disguised as an assessment. We document and explain — we don't push you into a bigger engagement unless there's a genuine need for one.</p>
-    <p class="timeline-note">Typically completed within 1–2 weeks depending on firm size.</p>
-  </div>
-</div>
-            <div class="service-card">
-        <h3>Law Firm Security Baseline & Hardening</h3>
+      <!-- SERVICE 1: SECURITY RISK SNAPSHOT -->
+      <div class="service-card">
+        <h3>Security Risk Snapshot</h3>
+        <p>
+          An on-site and Microsoft 365 assessment that documents exactly what you have and where you're exposed. You'll receive a written reference packet — asset inventory, network map, and a prioritized list of real risks — plus a walkthrough call to explain it all in plain language.
+        </p>
+
+        <button class="learn-more-btn" data-target="snapshot-details" onclick="toggleDetails(this)">Learn More</button>
+
+        <div class="service-details" id="snapshot-details">
+          <h4>What's Included</h4>
+          <ul>
+            <li><strong>On-site inventory</strong> of all workstations, laptops, servers, printers, and network equipment — including make, model, serial number, and end-of-life status</li>
+            <li><strong>Microsoft 365 environment audit</strong> — user accounts, admin roles, MFA status, licensing, and Secure Score</li>
+            <li><strong>A written reference packet</strong> you keep — asset inventory, a simple network diagram, and your top 5–8 prioritized risks explained in plain language, not technical jargon</li>
+            <li><strong>A walkthrough call</strong> to go over the findings together and answer questions</li>
+          </ul>
+
+          <h4>What This Isn't</h4>
+          <p>
+            A sales pitch disguised as an assessment. We document and explain — we don't push you into a bigger engagement unless there's a genuine need for one.
+          </p>
+
+          <p class="timeline-note">Typically completed within 1–2 weeks depending on firm size.</p>
+        </div>
+      </div>
+
+      <!-- SERVICE 2: SECURITY BASELINE & HARDENING -->
+      <div class="service-card">
+        <h3>Law Firm Security Baseline &amp; Hardening</h3>
         <p>
           A structured, fixed-scope engagement to strengthen Microsoft 365 security controls. Includes MFA enforcement, admin role review, conditional access hardening, email security review, backup verification, and a clear, prioritized remediation roadmap.
         </p>
+
+        <button class="learn-more-btn" data-target="hardening-details" onclick="toggleDetails(this)">Learn More</button>
+
+        <div class="service-details" id="hardening-details">
+          <h4>What's Included</h4>
+          <ul>
+            <li><strong>Microsoft 365 security configuration review</strong> — review and strengthen tenant-wide security settings, account protections, and administrative controls</li>
+            <li><strong>MFA enforcement and account security</strong> — verify multi-factor authentication coverage and strengthen sign-in requirements for attorneys, staff, and administrative accounts</li>
+            <li><strong>Administrative role review</strong> — identify unnecessary elevated permissions and ensure administrative access is limited to authorized personnel</li>
+            <li><strong>Conditional Access hardening</strong> — implement or refine access policies based on user identity, device status, location, and sign-in risk, where licensing permits</li>
+            <li><strong>Email security review</strong> — evaluate anti-phishing, anti-spam, and email protection settings to help reduce business email compromise and malicious message exposure</li>
+            <li><strong>Backup and recovery verification</strong> — review available backup protections and confirm that recovery procedures are documented and understood</li>
+            <li><strong>A prioritized remediation roadmap</strong> — provide written findings identifying completed improvements, remaining gaps, and recommended next steps</li>
+          </ul>
+
+          <h4>What This Isn't</h4>
+          <p>
+            A complete IT overhaul or a replacement for your existing IT provider. We focus specifically on security controls, configuration, and risk reduction — working alongside your current technology team.
+          </p>
+
+          <p class="timeline-note">
+            Typically completed within 2–4 weeks depending on firm size, existing configurations, and the scope of required remediation.
+          </p>
+        </div>
       </div>
 
+      <!-- SERVICE 3: FRACTIONAL SECURITY OVERSIGHT -->
       <div class="service-card">
         <h3>Fractional Security Oversight</h3>
         <p>
           Ongoing security oversight for law firms that want continued protection without hiring a full-time engineer. Includes monthly posture review, Secure Score monitoring, patch and backup verification, and quarterly executive review meetings.
         </p>
+
+        <button class="learn-more-btn" data-target="oversight-details" onclick="toggleDetails(this)">Learn More</button>
+
+        <div class="service-details" id="oversight-details">
+          <h4>What's Included</h4>
+          <ul>
+            <li><strong>Monthly security posture review</strong> — evaluate the firm's Microsoft 365 security configuration and identify changes that could introduce new risks</li>
+            <li><strong>Microsoft Secure Score monitoring</strong> — track security improvements, identify declining scores, and recommend practical actions to strengthen your security posture</li>
+            <li><strong>Patch management verification</strong> — review available reporting to verify that workstations and supported systems are receiving security updates</li>
+            <li><strong>Backup verification</strong> — review backup status, available reports, and recovery readiness to help identify potential gaps</li>
+            <li><strong>Account and access oversight</strong> — periodically review user accounts, administrative privileges, MFA coverage, and access changes</li>
+            <li><strong>Security recommendations and tracking</strong> — maintain a prioritized list of identified risks, recommended actions, and outstanding remediation items</li>
+            <li><strong>Quarterly executive review</strong> — provide firm leadership with a plain-language summary of security posture, progress, outstanding concerns, and recommended priorities</li>
+          </ul>
+
+          <h4>What This Isn't</h4>
+          <p>
+            A managed IT service or a replacement for your existing IT provider. We do not provide helpdesk support, daily system administration, or emergency incident response. Our role is to provide independent security oversight and help ensure important security responsibilities aren't overlooked.
+          </p>
+
+          <p class="timeline-note">
+            Ongoing monthly engagement, with quarterly leadership reviews and continuous tracking of identified security priorities.
+          </p>
+        </div>
       </div>
 
+      <!-- SERVICE 4: FOCUSED ADVISORY -->
       <div class="service-card">
         <h3>Focused Advisory Only</h3>
         <p>
           We do not provide general IT support, helpdesk services, or emergency incident response. Our focus is on security hardening and structured oversight — working alongside your existing IT provider.
         </p>
+
+        <button class="learn-more-btn" data-target="advisory-details" onclick="toggleDetails(this)">Learn More</button>
+
+        <div class="service-details" id="advisory-details">
+          <h4>What's Included</h4>
+          <ul>
+            <li><strong>Security-focused guidance</strong> — provide practical recommendations for improving your firm's cybersecurity posture without introducing unnecessary complexity</li>
+            <li><strong>Microsoft 365 security consultation</strong> — help evaluate security configurations, account protections, access controls, and available Microsoft security features</li>
+            <li><strong>Risk and control guidance</strong> — explain identified security weaknesses, their potential business impact, and reasonable steps to address them</li>
+            <li><strong>IT provider coordination</strong> — work alongside your existing IT provider to communicate security priorities and clarify recommended changes</li>
+            <li><strong>Policy and procedure recommendations</strong> — provide guidance on foundational security practices, access management, backup expectations, and employee security responsibilities</li>
+            <li><strong>Decision support</strong> — help firm leadership understand security-related technology decisions before committing to changes or additional services</li>
+          </ul>
+
+          <h4>What This Isn't</h4>
+          <p>
+            General IT consulting, helpdesk support, hands-on system administration, or emergency incident response. Our advisory services remain focused on cybersecurity oversight, risk reduction, and informed decision-making.
+          </p>
+
+          <p class="timeline-note">
+            Scheduled advisory sessions based on the firm's needs and agreed-upon scope. Additional work or implementation services are handled separately.
+          </p>
+        </div>
       </div>
+
     </div>
   </section>
 
-<footer id="Schedule a Consultation">
-  <h3>Schedule a Consultation</h3>
-  <p>Reduce risk. Strengthen controls. Build with confidence.</p>
-  
-  <a href="https://outlook.office.com/book/SkyPointSystemsConsultations@skypointsystems.com/?ismsaljsauthenabled" class="cta-button" target="_blank" rel="noopener">Book a Time</a>
-  <div class="contact-info">
-    <a href="tel:+16232973396" class="phone-link">(623) 297-3396</a>
-    <a href="mailto:info@skypointsystems.com" class="email-link">info@skypointsystems.com</a>
-  </div>
-  <p class="copyright">© 2026 Sky Point Systems. All rights reserved.</p>
-</footer>
-<script>
-  function toggleDetails(button) {
-    const targetId = button.getAttribute('data-target');
-    const details = document.getElementById(targetId);
-    details.classList.toggle('open');
-    button.textContent = details.classList.contains('open') ? 'Show Less' : 'Learn More';
-  }
-</script>
+  <footer id="Schedule a Consultation">
+    <h3>Schedule a Consultation</h3>
+    <p>Reduce risk. Strengthen controls. Build with confidence.</p>
+
+    <a href="https://outlook.office.com/book/SkyPointSystemsConsultations@skypointsystems.com/?ismsaljsauthenabled" class="cta-button" target="_blank" rel="noopener">Book a Time</a>
+
+    <div class="contact-info">
+      <a href="tel:+16232973396" class="phone-link">(623) 297-3396</a>
+      <a href="mailto:info@skypointsystems.com" class="email-link">info@skypointsystems.com</a>
+    </div>
+
+    <p class="copyright">© 2026 Sky Point Systems. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleDetails(button) {
+      const targetId = button.getAttribute('data-target');
+      const details = document.getElementById(targetId);
+
+      if (!details) return;
+
+      details.classList.toggle('open');
+
+      const isOpen = details.classList.contains('open');
+
+      button.textContent = isOpen ? 'Show Less' : 'Learn More';
+      button.setAttribute('aria-expanded', isOpen);
+    }
+  </script>
+
 </body>
 </html>
